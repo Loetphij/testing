@@ -1,0 +1,8 @@
+Commits :
+cbbed0e Added style.css file
+af102ed Added Description
+a9a28a4 Added Homepage
+Jumlah file .html : 2
+Jumlah file .css : 1
+Jumlah yg dilacak Git : 3
+
